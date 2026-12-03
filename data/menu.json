@@ -1,0 +1,157 @@
+{
+  "title": "La carte",
+  "currency": "DA",
+  "note": "Laits végétaux (avoine ou amande) : + 50 DA.",
+  "categories": [
+    {
+      "id": "cafes",
+      "name": "Cafés",
+      "items": [
+        {
+          "name": "Espresso",
+          "price": 200,
+          "slug": "espresso",
+          "alt": "Espresso servi dans une tasse en céramique blanche, entourée de grains de café."
+        },
+        {
+          "name": "Double espresso",
+          "price": 300,
+          "slug": "double-espresso",
+          "alt": "Double espresso à la crema dense dans une tasse en céramique."
+        },
+        {
+          "name": "Cappuccino",
+          "price": 350,
+          "slug": "cappuccino",
+          "alt": "Cappuccino avec latte art dans une tasse en céramique."
+        },
+        {
+          "name": "Café latte",
+          "price": 400,
+          "slug": "cafe-latte",
+          "alt": "Café latte servi dans un grand verre, avec une cuillère sur la soucoupe."
+        },
+        {
+          "name": "Flat white",
+          "price": 450,
+          "slug": "flat-white",
+          "alt": "Flat white avec latte art, posé sur une table en bois."
+        },
+        {
+          "name": "Moka",
+          "price": 450,
+          "slug": "moka",
+          "alt": "Moka au chocolat servi dans un verre, avec des éclats de chocolat."
+        },
+        {
+          "name": "Café filtre V60",
+          "price": 500,
+          "slug": "v60",
+          "alt": "Café filtre V60 fraîchement préparé sur un comptoir en bois."
+        },
+        {
+          "name": "Cold brew",
+          "price": 500,
+          "slug": "cold-brew",
+          "alt": "Cold brew servi sur glace, entouré de grains de café."
+        },
+        {
+          "name": "Iced latte",
+          "price": 450,
+          "slug": "iced-latte",
+          "alt": "Iced latte glacé dans un verre, servi sur une table en bois."
+        },
+        {
+          "name": "Americano",
+          "price": 300,
+          "slug": "americano",
+          "alt": "Americano dans une chope en verre, posé sur une planche en bois."
+        }
+      ]
+    },
+    {
+      "id": "sans-cafe",
+      "name": "Sans café",
+      "items": [
+        {
+          "name": "Matcha latte",
+          "price": 550,
+          "slug": "matcha-latte",
+          "alt": "Matcha latte avec latte art dans une tasse, sur une table en bois."
+        },
+        {
+          "name": "Chai latte",
+          "price": 500,
+          "slug": "chai-latte",
+          "alt": "Chai latte dans une tasse en céramique avec un bâton de cannelle."
+        },
+        {
+          "name": "Chocolat chaud",
+          "price": 400,
+          "slug": "hot-chocolate",
+          "alt": "Chocolat chaud dans une tasse vintage, près d'une fenêtre."
+        },
+        {
+          "name": "Citronnade maison",
+          "price": 350,
+          "slug": "lemonade",
+          "alt": "Citronnade maison avec citron et menthe fraîche."
+        },
+        {
+          "name": "Iced tea pêche",
+          "price": 350,
+          "slug": "iced-tea-peach",
+          "alt": "Verre d’iced tea pêche avec des tranches de pêche fraîche."
+        },
+        {
+          "name": "Eau pétillante",
+          "price": 150,
+          "slug": "sparkling-water",
+          "alt": "Eau pétillante servie dans un verre, bulles visibles."
+        }
+      ]
+    },
+    {
+      "id": "a-grignoter",
+      "name": "À grignoter",
+      "items": [
+        {
+          "name": "Croissant",
+          "price": 150,
+          "slug": "croissant",
+          "alt": "Croissants dorés et feuilletés, fraîchement sortis du four."
+        },
+        {
+          "name": "Pain au chocolat",
+          "price": 180,
+          "slug": "pain-au-chocolat",
+          "alt": "Pain au chocolat doré posé sur une surface claire."
+        },
+        {
+          "name": "Cookie maison",
+          "price": 200,
+          "slug": "cookie",
+          "alt": "Cookie maison aux pépites de chocolat sur un fond clair."
+        },
+        {
+          "name": "Banana bread",
+          "price": 300,
+          "slug": "banana-bread",
+          "alt": "Tranches de banana bread sur une planche en bois."
+        },
+        {
+          "name": "Cheesecake",
+          "price": 400,
+          "slug": "cheesecake",
+          "alt": "Part de cheesecake garnie de fruits rouges."
+        },
+        {
+          "name": "Granola, yaourt & miel",
+          "price": 450,
+          "slug": "granola",
+          "alt": "Bol de granola, yaourt et fruits rouges."
+        }
+      ]
+    }
+  ]
+}
