@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison 7 — Café de spécialité à Alger</title>
+  <meta name="description" content="Maison 7, café de spécialité à Alger. Espresso, filtre V60, boissons froides et pâtisseries maison. La carte, les horaires et l'adresse.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="logo-mark.jpeg" type="image/jpeg">
+  <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#carte">Aller à la carte</a>
+
+  <header class="hero">
+
+
+    <div class="wrap">
+      <div class="hero__meta">
+        <span>Alger, Algérie</span>
+        <span>Ouvert tous les jours, 7h30–20h</span>
+      </div>
+
+      <div class="hero__main">
+        <div class="hero__lede">
+          <div class="hero__stamp">
+            <img class="seal" src="logo-mark.jpeg" alt="Emblème Maison 7" width="380" height="380">
+            <p class="hero__kicker">Café de spécialité</p>
+          </div>
+
+          <h1 class="wordmark" aria-label="Maison 7">
+            <span class="wordmark__word" aria-hidden="true">maison</span>
+            <span class="wordmark__seven" aria-hidden="true">7</span>
+          </h1>
+
+          <p class="tagline">Torréfaction locale, pâtisseries du matin et tables pour rester un peu.</p>
+
+          <div class="hero__links">
+            <a href="#carte">Voir la carte</a>
+            <a href="#infos">Nous trouver</a>
+          </div>
+        </div>
+
+        <aside class="daily" aria-labelledby="daily-title">
+          <p class="daily__label" id="daily-title">Aujourd'hui au comptoir</p>
+          <p class="daily__origin">Éthiopie, Guji</p>
+          <p class="daily__notes">Jasmin, pêche blanche, miel.</p>
+          <p class="daily__price">Filtre V60, 500 <span>DA</span></p>
+          <p class="daily__foot">Mouture disponible à la maison.</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="section-nav" aria-label="Catégories de la carte">
+    <div class="wrap section-nav__inner">
+      <a href="#cafes">Cafés</a>
+      <a href="#sans-cafe">Sans café</a>
+      <a href="#grigoter">À grignoter</a>
+    </div>
+  </nav>
+
+  <main id="carte" class="wrap" tabindex="-1">
+    <header class="menu__head">
+      <h2>La carte</h2>
+      <p>Les classiques du comptoir, les filtres du moment et de quoi tenir jusqu'au soir. Prix en dinars algériens.</p>
+    </header>
+
+    <div class="menu-grid">
+      <section id="cafes" class="category" aria-labelledby="cafes-titre">
+        <h3 id="cafes-titre">Cafés</h3>
+        <ul class="dishes">
+          <li class="dish">
+            <span class="dish-name">Espresso</span>
+            <span class="dish-price">200<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Double espresso</span>
+            <span class="dish-price">300<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Cappuccino<span class="dish-note">Mousse de lait épaisse</span></span>
+            <span class="dish-price">350<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Café latte</span>
+            <span class="dish-price">400<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Flat white<span class="dish-note">Double ristretto, lait micro-moussé</span></span>
+            <span class="dish-price">450<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Moka<span class="dish-note">Chocolat noir, espresso</span></span>
+            <span class="dish-price">450<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Café filtre V60<span class="dish-note">Origine tournante</span></span>
+            <span class="dish-price">500<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Cold brew<span class="dish-note">Infusé 18 h à froid</span></span>
+            <span class="dish-price">500<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Iced latte</span>
+            <span class="dish-price">450<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Americano</span>
+            <span class="dish-price">300<span class="dish-unit">DA</span></span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="sans-cafe" class="category" aria-labelledby="sans-cafe-titre">
+        <h3 id="sans-cafe-titre">Sans café</h3>
+        <ul class="dishes">
+          <li class="dish">
+            <span class="dish-name">Matcha latte<span class="dish-note">Matcha cérémonial, lait au choix</span></span>
+            <span class="dish-price">550<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Chai latte<span class="dish-note">Épices maison</span></span>
+            <span class="dish-price">500<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Chocolat chaud<span class="dish-note">Chocolat noir 70 %</span></span>
+            <span class="dish-price">400<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Citronnade maison</span>
+            <span class="dish-price">350<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Iced tea pêche</span>
+            <span class="dish-price">350<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Eau pétillante</span>
+            <span class="dish-price">150<span class="dish-unit">DA</span></span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="grigoter" class="category" aria-labelledby="grigoter-titre">
+        <h3 id="grigoter-titre">À grignoter</h3>
+        <ul class="dishes">
+          <li class="dish">
+            <span class="dish-name">Croissant</span>
+            <span class="dish-price">150<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Pain au chocolat</span>
+            <span class="dish-price">180<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Cookie maison</span>
+            <span class="dish-price">200<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Banana bread</span>
+            <span class="dish-price">300<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Cheesecake</span>
+            <span class="dish-price">400<span class="dish-unit">DA</span></span>
+          </li>
+          <li class="dish">
+            <span class="dish-name">Granola, yaourt &amp; miel<span class="dish-note">Fruits de saison</span></span>
+            <span class="dish-price">450<span class="dish-unit">DA</span></span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <p class="menu__note"><strong>Laits végétaux :</strong> avoine ou amande, + 50 DA. Les pâtisseries sont préparées sur place, jusqu'à épuisement.</p>
+
+    <section id="infos" class="infos" aria-labelledby="infos-titre">
+      <h2 id="infos-titre" class="visually-hidden">Informations pratiques</h2>
+      <div class="infos__grid">
+        <div class="info">
+          <p class="info__label">Adresse</p>
+          <p class="info__value">7, rue des Oliviers<br>16000 Alger</p>
+        </div>
+        <div class="info">
+          <p class="info__label">Horaires</p>
+          <p class="info__value">Lun–ven, 7h30–20h<br>Sam–dim, 9h–21h</p>
+        </div>
+        <div class="info">
+          <p class="info__label">Nous joindre</p>
+          <p class="info__value"><a href="tel:+213555070707">+213 555 07 07 07</a><br><a href="https://instagram.com/maison7.alger">@maison7.alger</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="tile-band" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="tile-foot" width="56" height="56" patternUnits="userSpaceOnUse">
+          <rect width="56" height="56" fill="#0A0A0A"/>
+          <path d="M28 3 53 28 28 53 3 28Z" fill="none" stroke="#F1E7D3" stroke-width="1.5" opacity=".5"/>
+          <path d="M28 14 42 28 28 42 14 28Z" fill="#D5A960"/>
+          <circle cx="28" cy="28" r="4.5" fill="#0A0A0A"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#tile-foot)"/>
+    </svg>
+
+    <div class="wrap">
+      <p class="footer-big">On vous garde une place.</p>
+      <div class="footer-bottom">
+        <span class="footer-brand"><img class="footer-seal" src="logo-mark.jpeg" alt="" width="380" height="380">maison 7</span>
+        <span>Café de spécialité, Alger</span>
+        <span>Carte d'hiver 2026</span>
+        <span>Prix en dinars algériens</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
