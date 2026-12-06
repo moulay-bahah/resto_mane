@@ -4,152 +4,338 @@
   "note": "Laits végétaux (avoine ou amande) : + 50 mru.",
   "categories": [
     {
+      "id": "sandwichs",
+      "name": "Sandwichs",
+      "items": [
+        {
+          "name": "Sandwich poulet",
+          "price": 120,
+          "slug": "sandwich-poulet",
+          "alt": "Sandwich au poulet croustillant garni de salade, servi sur une planche en bois."
+        },
+        {
+          "name": "Sandwich viande",
+          "price": 120,
+          "slug": "sandwich-viande",
+          "alt": "Sandwich au bœuf garni de coriandre fraîche, accompagné de salsa."
+        },
+        {
+          "name": "Baguette viande",
+          "price": 150,
+          "slug": "baguette-viande",
+          "alt": "Baguette garnie de viande et de crudités, dressée sur une assiette."
+        },
+        {
+          "name": "Sandwich crispy",
+          "price": 150,
+          "slug": "sandwich-crispy",
+          "alt": "Sandwich crispy au poulet avec coleslaw et sauce, sur une planche."
+        },
+        {
+          "name": "Club sandwich",
+          "price": 150,
+          "slug": "club-sandwich",
+          "alt": "Club sandwich aux légumes frais accompagné de frites."
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "items": [
+        {
+          "name": "Chicken burger",
+          "price": 130,
+          "slug": "chicken-burger",
+          "alt": "Burger au poulet croustillant, salade et sauce, sur une assiette noire."
+        },
+        {
+          "name": "Double chicken burger",
+          "price": 200,
+          "slug": "double-chicken-burger",
+          "alt": "Double burger au poulet et au fromage fondant, sur une planche en bois."
+        },
+        {
+          "name": "Burger crispy",
+          "price": 150,
+          "slug": "burger-crispy",
+          "alt": "Burger gourmand accompagné de frites croustillantes."
+        },
+        {
+          "name": "Double burger crispy",
+          "price": 220,
+          "slug": "double-burger-crispy",
+          "alt": "Double burger au fromage fondant et frites, sur une planche en bois."
+        }
+      ]
+    },
+    {
+      "id": "tacos",
+      "name": "Tacos & Burritos",
+      "items": [
+        {
+          "name": "Tacos poulet",
+          "price": 150,
+          "slug": "tacos-poulet",
+          "alt": "Tacos au poulet garnis de légumes frais, servis sur une assiette noire."
+        },
+        {
+          "name": "Tacos viande",
+          "price": 150,
+          "slug": "tacos-viande",
+          "alt": "Tacos au bœuf garnis de coriandre et d'oignons frais."
+        },
+        {
+          "name": "Tacos crispy",
+          "price": 170,
+          "slug": "tacos-crispy",
+          "alt": "Tacos crispy servis avec consommé et radis frais."
+        },
+        {
+          "name": "Tacos XL",
+          "price": 230,
+          "slug": "tacos-xl",
+          "alt": "Deux grands tacos garnis de légumes frais, sur une planche en bois."
+        },
+        {
+          "name": "Burritos",
+          "price": 250,
+          "slug": "burritos",
+          "alt": "Burrito généreux accompagné de pico de gallo."
+        },
+        {
+          "name": "Tacos gratiné",
+          "price": 200,
+          "slug": "tacos-gratine",
+          "alt": "Tacos gratinés garnis de légumes colorés et de fromage."
+        },
+        {
+          "name": "Tacos pané",
+          "price": 200,
+          "slug": "tacos-pane",
+          "alt": "Tacos au poulet pané accompagnés de salsa et de crème fraîche."
+        }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "name": "Pizzas",
+      "items": [
+        {
+          "name": "Pizza margherita",
+          "price": 200,
+          "slug": "pizza-margherita",
+          "alt": "Pizza margherita avec basilic frais et mozzarella fondue."
+        },
+        {
+          "name": "Pizza poulet",
+          "price": 200,
+          "slug": "pizza-poulet",
+          "alt": "Pizza au poulet garnie de légumes, sur une planche en bois."
+        },
+        {
+          "name": "Pizza viande",
+          "price": 200,
+          "slug": "pizza-viande",
+          "alt": "Pizza généreuse garnie de viande et de fromage râpé."
+        },
+        {
+          "name": "Pizza pepperoni",
+          "price": 250,
+          "slug": "pizza-pepperoni",
+          "alt": "Pizza pepperoni avec fromage fondu et pepperoni croustillant."
+        }
+      ]
+    },
+    {
+      "id": "shawarma",
+      "name": "Shawarma",
+      "items": [
+        {
+          "name": "Shawarma poulet",
+          "price": 100,
+          "slug": "shawarma-poulet",
+          "alt": "Shawarma au poulet avec sauces, tomates et légumes frais."
+        },
+        {
+          "name": "Shawarma viande",
+          "price": 130,
+          "slug": "shawarma-viande",
+          "alt": "Shawarma au bœuf garni de crudités, sur une planche en bois."
+        }
+      ]
+    },
+    {
       "id": "cafes",
       "name": "Cafés",
       "items": [
         {
-          "name": "Espresso",
-          "price": 200,
+          "name": "Café expresso",
+          "price": 50,
           "slug": "espresso",
           "alt": "Espresso servi dans une tasse en céramique blanche, entourée de grains de café."
         },
         {
-          "name": "Double espresso",
-          "price": 300,
-          "slug": "double-espresso",
-          "alt": "Double espresso à la crema dense dans une tasse en céramique."
+          "name": "Café nous-nous",
+          "price": 60,
+          "slug": "flat-white",
+          "alt": "Café nous-nous avec latte art, servi dans une tasse en céramique."
+        },
+        {
+          "name": "Café au lait",
+          "price": 60,
+          "slug": "cafe-latte",
+          "alt": "Café au lait servi dans un grand verre, avec une cuillère sur la soucoupe."
         },
         {
           "name": "Cappuccino",
-          "price": 350,
+          "price": 80,
           "slug": "cappuccino",
           "alt": "Cappuccino avec latte art dans une tasse en céramique."
-        },
-        {
-          "name": "Café latte",
-          "price": 400,
-          "slug": "cafe-latte",
-          "alt": "Café latte servi dans un grand verre, avec une cuillère sur la soucoupe."
-        },
-        {
-          "name": "Flat white",
-          "price": 450,
-          "slug": "flat-white",
-          "alt": "Flat white avec latte art, posé sur une table en bois."
-        },
-        {
-          "name": "Moka",
-          "price": 450,
-          "slug": "moka",
-          "alt": "Moka au chocolat servi dans un verre, avec des éclats de chocolat."
-        },
-        {
-          "name": "Café filtre V60",
-          "price": 500,
-          "slug": "v60",
-          "alt": "Café filtre V60 fraîchement préparé sur un comptoir en bois."
-        },
-        {
-          "name": "Cold brew",
-          "price": 500,
-          "slug": "cold-brew",
-          "alt": "Cold brew servi sur glace, entouré de grains de café."
-        },
-        {
-          "name": "Iced latte",
-          "price": 450,
-          "slug": "iced-latte",
-          "alt": "Iced latte glacé dans un verre, servi sur une table en bois."
-        },
-        {
-          "name": "Americano",
-          "price": 300,
-          "slug": "americano",
-          "alt": "Americano dans une chope en verre, posé sur une planche en bois."
         }
       ]
     },
     {
-      "id": "sans-cafe",
-      "name": "Sans café",
+      "id": "boissons",
+      "name": "Boissons",
       "items": [
         {
-          "name": "Matcha latte",
-          "price": 550,
-          "slug": "matcha-latte",
-          "alt": "Matcha latte avec latte art dans une tasse, sur une table en bois."
+          "name": "L’eau",
+          "price": 20,
+          "slug": "eau",
+          "alt": "Verre d'eau fraîche posé sur une table ensoleillée."
         },
         {
-          "name": "Chai latte",
-          "price": 500,
-          "slug": "chai-latte",
-          "alt": "Chai latte dans une tasse en céramique avec un bâton de cannelle."
+          "name": "Coca",
+          "price": 30,
+          "slug": "coca",
+          "alt": "Verre de cola bien frais avec glaçons et condensation."
         },
         {
-          "name": "Chocolat chaud",
-          "price": 400,
+          "name": "Hawai",
+          "price": 30,
+          "slug": "hawai",
+          "alt": "Boisson orange pétillante servie dans un gobelet avec glaçons."
+        },
+        {
+          "name": "chocolate",
+          "price": 30,
           "slug": "hot-chocolate",
           "alt": "Chocolat chaud dans une tasse vintage, près d'une fenêtre."
-        },
-        {
-          "name": "Citronnade maison",
-          "price": 350,
-          "slug": "lemonade",
-          "alt": "Citronnade maison avec citron et menthe fraîche."
-        },
-        {
-          "name": "Iced tea pêche",
-          "price": 350,
-          "slug": "iced-tea-peach",
-          "alt": "Verre d’iced tea pêche avec des tranches de pêche fraîche."
-        },
-        {
-          "name": "Eau pétillante",
-          "price": 150,
-          "slug": "sparkling-water",
-          "alt": "Eau pétillante servie dans un verre, bulles visibles."
         }
       ]
     },
     {
-      "id": "a-grignoter",
-      "name": "À grignoter",
+      "id": "jus",
+      "name": "Jus & fruits",
       "items": [
         {
-          "name": "Croissant",
+          "name": "Jus banane",
+          "price": 100,
+          "slug": "jus-banane",
+          "alt": "Verre de jus de banane frais avec bananes mûres sur une planche en bois."
+        },
+        {
+          "name": "Jus cocktail",
           "price": 150,
-          "slug": "croissant",
-          "alt": "Croissants dorés et feuilletés, fraîchement sortis du four."
+          "slug": "jus-cocktail",
+          "alt": "Verre de cocktail de fruits frais avec citron vert et tranches de pêche."
         },
         {
-          "name": "Pain au chocolat",
-          "price": 180,
-          "slug": "pain-au-chocolat",
-          "alt": "Pain au chocolat doré posé sur une surface claire."
+          "name": "Jus avocat",
+          "price": 100,
+          "slug": "jus-avocat",
+          "alt": "Jus d'avocat onctueux servi dans un verre, garni d'une tranche de citron vert."
         },
         {
-          "name": "Cookie maison",
+          "name": "Jus orange",
+          "price": 100,
+          "slug": "jus-orange",
+          "alt": "Jus d'orange frais avec tranches d'orange, en vue de dessus."
+        },
+        {
+          "name": "Jus mangue",
+          "price": 130,
+          "slug": "jus-mangue",
+          "alt": "Jus de mangue frais avec tranches de fruits, servi dans un verre."
+        },
+        {
+          "name": "Salade de fruits",
+          "price": 150,
+          "slug": "salade-de-fruits",
+          "alt": "Salade de fruits frais servie dans un bol en bois."
+        }
+      ]
+    },
+    {
+      "id": "milkshakes",
+      "name": "Milkshakes",
+      "items": [
+        {
+          "name": "Milkshake fraise",
+          "price": 150,
+          "slug": "milkshake-fraise",
+          "alt": "Milkshake à la fraise avec fraises fraîches et chantilly."
+        },
+        {
+          "name": "Milkshake chocolat",
+          "price": 150,
+          "slug": "milkshake-chocolat",
+          "alt": "Milkshake au chocolat onctueux servi dans un gobelet."
+        },
+        {
+          "name": "Milkshake Lotus",
+          "price": 150,
+          "slug": "milkshake-lotus",
+          "alt": "Milkshake caramel avec chantilly et biscuit Lotus."
+        },
+        {
+          "name": "Milkshake Cerelac",
+          "price": 150,
+          "slug": "milkshake-cerelac",
+          "alt": "Milkshake à la vanille servi dans un grand verre sur une table en bois."
+        }
+      ]
+    },
+    {
+      "id": "chichas",
+      "name": "Chichas",
+      "items": [
+        {
+          "name": "Chicha Love",
           "price": 200,
-          "slug": "cookie",
-          "alt": "Cookie maison aux pépites de chocolat sur un fond clair."
+          "slug": "chicha-love",
+          "alt": "Chicha décorée de fruits, installée sur une table en bois."
         },
         {
-          "name": "Banana bread",
+          "name": "Chicha menthe",
+          "price": 150,
+          "slug": "chicha-menthe",
+          "alt": "Chicha avec fumée, éclairée par des néons colorés."
+        },
+        {
+          "name": "Chicha mi amor",
+          "price": 200,
+          "slug": "chicha-mi-amor",
+          "alt": "Chicha avec charbon incandescent et lumière bokeh."
+        },
+        {
+          "name": "Chicha pomme",
+          "price": 150,
+          "slug": "chicha-pomme",
+          "alt": "Chicha avec fourneau à la pomme, installée en extérieur."
+        },
+        {
+          "name": "Chicha mixte",
+          "price": 200,
+          "slug": "chicha-mixte",
+          "alt": "Salon de chicha chaleureux avec une chicha sur table."
+        },
+        {
+          "name": "Chicha maison 7",
           "price": 300,
-          "slug": "banana-bread",
-          "alt": "Tranches de banana bread sur une planche en bois."
-        },
-        {
-          "name": "Cheesecake",
-          "price": 400,
-          "slug": "cheesecake",
-          "alt": "Part de cheesecake garnie de fruits rouges."
-        },
-        {
-          "name": "Granola, yaourt & miel",
-          "price": 450,
-          "slug": "granola",
-          "alt": "Bol de granola, yaourt et fruits rouges."
+          "slug": "chicha-maison-7",
+          "alt": "Collection de chichas élégantes présentées sur un comptoir de bar."
         }
       ]
     }

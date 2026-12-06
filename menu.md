@@ -2,49 +2,49 @@
 
 | Article | Prix |
 |---|---|
-| Sandwich poulet | 1200 |
-| Sandwich viande | 1200 |
-| Baguette viande | 1500 |
-| Sandwich crispy | 1500 |
-| Club sandwich | 1500 |
-| Chicken burger | 1300 |
-| Double chicken burger | 2000 |
-| Burger crispy | 1500 |
-| Double burger crispy | 2200 |
-| Tacos poulet | 1500 |
-| Tacos viande | 1500 |
-| Tacos crispy | 1700 |
-| Tacos XL | 2300 |
-| Burritos | 2500 |
-| Tacos gratiné | 2000 |
-| Tacos pané | 2000 |
-| Pizza margherita | 2000 |
-| Pizza poulet | 2000 |
-| Pizza viande | 2000 |
-| Pizza pepperoni | 2500 |
-| Shawarma poulet | 1000 |
-| Shawarma viande | 1300 |
-| Café expresso | 500 |
-| Café nous-nous | 600 |
-| Café au lait | 600 |
-| Cappuccino | 800 |
-| L’eau | 200 |
-| Coca | 300 |
-| Hawai | 300 |
-| chocolate | 300 |
-| Jus banane | 1000 |
-| Jus cocktail | 1500 |
-| Jus avocat | 1000 |
-| Jus orange | 1000 |
-| Jus mangue | 1300 |
-| Milkshake fraise | 1500 |
-| Milkshake chocolat | 1500 |
-| Milkshake Lotus | 1500 |
-| Milkshake Cerelac | 1500 |
-| Salade de fruits | 1500 |
-| Chicha Love | 2000 |
-| Chicha menthe | 1500 |
-| Chicha mi amor | 2000 |
-| Chicha pomme | 1500 |
-| Chicha mixte | 2000 |
-| Chicha maison 7 | 3000 |
+| Sandwich poulet | 120 |
+| Sandwich viande | 120 |
+| Baguette viande | 150 |
+| Sandwich crispy | 150 |
+| Club sandwich | 150 |
+| Chicken burger | 130 |
+| Double chicken burger | 200 |
+| Burger crispy | 150 |
+| Double burger crispy | 220 |
+| Tacos poulet | 150 |
+| Tacos viande | 150 |
+| Tacos crispy | 170 |
+| Tacos XL | 230 |
+| Burritos | 250 |
+| Tacos gratiné | 200 |
+| Tacos pané | 200 |
+| Pizza margherita | 200 |
+| Pizza poulet | 200 |
+| Pizza viande | 200 |
+| Pizza pepperoni | 250 |
+| Shawarma poulet | 100 |
+| Shawarma viande | 130 |
+| Café expresso | 50 |
+| Café nous-nous | 60 |
+| Café au lait | 60 |
+| Cappuccino | 80 |
+| L’eau | 20 |
+| Coca | 30 |
+| Hawai | 30 |
+| chocolate | 30 |
+| Jus banane | 100 |
+| Jus cocktail | 150 |
+| Jus avocat | 100 |
+| Jus orange | 100 |
+| Jus mangue | 130 |
+| Milkshake fraise | 150 |
+| Milkshake chocolat | 150 |
+| Milkshake Lotus | 150 |
+| Milkshake Cerelac | 150 |
+| Salade de fruits | 150 |
+| Chicha Love | 200 |
+| Chicha menthe | 150 |
+| Chicha mi amor | 200 |
+| Chicha pomme | 150 |
+| Chicha mixte | 200 |
+| Chicha maison 7 | 300 |
