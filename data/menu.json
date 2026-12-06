@@ -77,25 +77,25 @@
           "name": "Tacos poulet",
           "price": 150,
           "slug": "tacos-poulet",
-          "alt": "Tacos au poulet garnis de légumes frais, servis sur une assiette noire."
+          "alt": "Tacos français au poulet et aux frites, enveloppés dans une galette grillée."
         },
         {
           "name": "Tacos viande",
           "price": 150,
           "slug": "tacos-viande",
-          "alt": "Tacos au bœuf garnis de coriandre et d'oignons frais."
+          "alt": "Tacos français à la viande de bœuf et aux frites, servis sur une planche en bois."
         },
         {
           "name": "Tacos crispy",
           "price": 170,
           "slug": "tacos-crispy",
-          "alt": "Tacos crispy servis avec consommé et radis frais."
+          "alt": "Tacos crispy grillé, marqué sur le gril et garni de viande et de fromage."
         },
         {
           "name": "Tacos XL",
           "price": 230,
           "slug": "tacos-xl",
-          "alt": "Deux grands tacos garnis de légumes frais, sur une planche en bois."
+          "alt": "Grand tacos XL à la viande, aux légumes et aux frites, coupé en deux."
         },
         {
           "name": "Burritos",
@@ -107,13 +107,13 @@
           "name": "Tacos gratiné",
           "price": 200,
           "slug": "tacos-gratine",
-          "alt": "Tacos gratinés garnis de légumes colorés et de fromage."
+          "alt": "Tacos gratiné au cheddar fondant et aux frites, sur une planche en bois."
         },
         {
           "name": "Tacos pané",
           "price": 200,
           "slug": "tacos-pane",
-          "alt": "Tacos au poulet pané accompagnés de salsa et de crème fraîche."
+          "alt": "Tacos au poulet pané et grillé, garni de crème et de légumes frais."
         }
       ]
     },
@@ -218,10 +218,10 @@
           "alt": "Boisson orange pétillante servie dans un gobelet avec glaçons."
         },
         {
-          "name": "chocolate",
+          "name": "Sprite",
           "price": 30,
-          "slug": "hot-chocolate",
-          "alt": "Chocolat chaud dans une tasse vintage, près d'une fenêtre."
+          "slug": "sprite",
+          "alt": "Bouteille et canette de Sprite bien fraîches, avec citron et gouttelettes d'eau."
         }
       ]
     },

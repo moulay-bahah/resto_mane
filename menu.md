@@ -31,7 +31,7 @@
 | L’eau | 20 |
 | Coca | 30 |
 | Hawai | 30 |
-| chocolate | 30 |
+| Sprite | 30 |
 | Jus banane | 100 |
 | Jus cocktail | 150 |
 | Jus avocat | 100 |
