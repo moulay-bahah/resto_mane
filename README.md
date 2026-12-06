@@ -1,6 +1,6 @@
 # Maison 7 — La carte
 
-Site de carte pour **Maison 7, café de spécialité à Alger**. Page unique, statique,
+Site de carte pour **Maison 7, café de spécialité à Nouakchott**. Page unique, statique,
 en français, pensée d'abord pour l'ouverture par QR code sur téléphone.
 
 ## Aperçu local

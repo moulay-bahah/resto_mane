@@ -87,7 +87,7 @@ const sections = data.categories
           data.currency
         )}">${item.price} <span class="item__currency" aria-hidden="true">${escapeHtml(
           data.currency
-        )}</span><span class="sr-only"> dinars algériens</span></span>
+        )}</span><span class="sr-only"> ouguiyas mauritaniens</span></span>
             </div>
             <h4 class="item__name">${escapeHtml(item.name)}</h4>
           </div>
@@ -115,7 +115,7 @@ const menuSchema = {
   "@context": "https://schema.org",
   "@type": "Menu",
   name: "La carte — Maison 7",
-  description: "Café de spécialité, Alger. Prix en dinars algériens (DA).",
+  description: "Café de spécialité, Nouakchott. Prix en ouguiyas mauritaniens (mru).",
   inLanguage: "fr",
   hasMenuSection: data.categories.map((category) => ({
     "@type": "MenuSection",
@@ -126,7 +126,7 @@ const menuSchema = {
       offers: {
         "@type": "Offer",
         price: String(item.price),
-        priceCurrency: "DZD",
+        priceCurrency: "MRU",
       },
     })),
   })),

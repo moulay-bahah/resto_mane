@@ -1,7 +1,7 @@
 {
   "title": "La carte",
-  "currency": "DA",
-  "note": "Laits végétaux (avoine ou amande) : + 50 DA.",
+  "currency": "mru",
+  "note": "Laits végétaux (avoine ou amande) : + 50 mru.",
   "categories": [
     {
       "id": "cafes",
