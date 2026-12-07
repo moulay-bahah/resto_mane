@@ -45,13 +45,13 @@
       "items": [
         {
           "name": "Chicken burger",
-          "price": 130,
+          "price": 150,
           "slug": "chicken-burger",
           "alt": "Burger au poulet croustillant, salade et sauce, sur une assiette noire."
         },
         {
           "name": "Double chicken burger",
-          "price": 200,
+          "price": 220,
           "slug": "double-chicken-burger",
           "alt": "Double burger au poulet et au fromage fondant, sur une planche en bois."
         },

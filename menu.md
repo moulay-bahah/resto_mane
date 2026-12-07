@@ -7,8 +7,8 @@
 | Baguette viande | 150 |
 | Sandwich crispy | 150 |
 | Club sandwich | 150 |
-| Chicken burger | 130 |
-| Double chicken burger | 200 |
+| Chicken burger | 150 |
+| Double chicken burger | 220 |
 | Burger crispy | 150 |
 | Double burger crispy | 220 |
 | Tacos poulet | 150 |
