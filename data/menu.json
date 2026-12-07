@@ -192,6 +192,18 @@
           "price": 80,
           "slug": "cappuccino",
           "alt": "Cappuccino avec latte art dans une tasse en céramique."
+        },
+        {
+          "name": "Café leche y leche",
+          "price": 60,
+          "slug": "cafe-leche-y-leche",
+          "alt": "Café leche y leche, espresso et lait concentré, servi dans un verre."
+        },
+        {
+          "name": "Lipton",
+          "price": 50,
+          "slug": "lipton",
+          "alt": "Tasse de thé Lipton fumante, servie sur une table."
         }
       ]
     },

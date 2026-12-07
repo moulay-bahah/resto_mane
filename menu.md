@@ -28,6 +28,8 @@
 | Café nous-nous | 60 |
 | Café au lait | 60 |
 | Cappuccino | 80 |
+| Café leche y leche | 60 |
+| Lipton | 50 |
 | L’eau | 20 |
 | Coca | 30 |
 | Hawai | 30 |
