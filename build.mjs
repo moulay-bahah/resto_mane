@@ -36,22 +36,9 @@ for (const item of items) {
   }
 }
 
-for (const width of [900, 1600]) {
-  const file = path.join(root, "assets", "images", `hero-${width}.webp`);
-  if (!existsSync(file)) missing.push(path.relative(root, file));
-}
-
 if (missing.length) {
   throw new Error(`Missing image files:\n- ${missing.join("\n- ")}`);
 }
-
-const nav = data.categories
-  .map(
-    (category) => `      <a class="menu-nav__link" href="#${category.id}">${escapeHtml(
-      category.name
-    )}</a>`
-  )
-  .join("\n");
 
 let itemNumber = 0;
 const sections = data.categories
@@ -145,7 +132,6 @@ const replaceBlock = (name, content) => {
   );
 };
 
-replaceBlock("NAV", nav);
 replaceBlock("MENU", sections);
 html = html.replace(
   /<!-- BUILD:NOTE -->[\s\S]*?<!-- \/BUILD:NOTE -->/g,

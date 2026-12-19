@@ -17,7 +17,7 @@ directement `index.html`.
 ```
 index.html            page (générée en partie par build.mjs)
 assets/css/styles.css design system
-assets/js/app.js      navigation active, apparitions, lightbox accessible
+assets/js/app.js      apparitions, lightbox accessible
 data/menu.json        source de vérité de la carte
 assets/images/        photos optimisées en WebP (480 et 960 px de large)
 fonts/                polices locales (Fraunces, Archivo)
